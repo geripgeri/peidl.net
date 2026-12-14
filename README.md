@@ -70,7 +70,7 @@ The ADR counter in the homelab section is kept in sync with the
 
 The page fetches `site-stats.json` (same-origin, so visitors still make
 zero external requests) and counts the number up when the stat scrolls
-into view. The static `25` in the HTML is the no-JS and fetch-failure fallback;
+into view. The static `26` in the HTML is the no-JS and fetch-failure fallback;
 step 2 above keeps it, and the number quoted here, in sync with the repo, so
 neither can drift. Both rewrites assert that they matched exactly once, so
 a rename that breaks either pattern fails the run loudly instead of
